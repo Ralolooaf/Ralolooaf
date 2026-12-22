@@ -1,3 +1,1 @@
-[![concordia](https://img.shields.io/github/commit-activity/t/google-deepmind/concordia?authorFilter=Ralolooaf&label=google-deepmind%2Fconcordia%20commits&color=1a7f37&style=for-the-badge)](https://github.com/google-deepmind/concordia/commits/main?author=Ralolooaf)
-[![codex-security](https://img.shields.io/github/commit-activity/t/openai/codex-security?authorFilter=Ralolooaf&label=openai%2Fcodex-security%20commits&color=1a7f37&style=for-the-badge)](https://github.com/openai/codex-security/commits/main?author=Ralolooaf)
-[![PyRIT](https://img.shields.io/github/commit-activity/t/microsoft/PyRIT?authorFilter=Ralolooaf&label=microsoft%2FPyRIT%20commits&color=1a7f37&style=for-the-badge)](https://github.com/microsoft/PyRIT/commits/main?author=Ralolooaf)
+[google-deepmind/concordia: 2 commits in main](https://github.com/google-deepmind/concordia/commits/main?author=Ralolooaf)
